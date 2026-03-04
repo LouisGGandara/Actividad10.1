@@ -1,2 +1,1 @@
-﻿// Esta es la rama principal
-Console.WriteLine("Rama principal");
+﻿// Este es el primer ejercicio
